@@ -1,5 +1,5 @@
 # Documentation
-## [ArgOption](ArgOption)
-## [ArgFlag](ArgFlag)
-## [ArgsParser](ArgsParser)
-## [UserError](UserError)
+* [ArgOption](ArgOption)
+* [ArgFlag](ArgFlag)
+* [ArgsParser](ArgsParser)
+* [UserError](UserError)
