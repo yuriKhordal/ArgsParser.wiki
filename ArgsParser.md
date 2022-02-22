@@ -1,8 +1,7 @@
-# ArgsParser
+Represents a parser of command line arguments.
 ```Python
 from argsparser import ArgsParser
 ```
-Represents a parser of command line arguments.
 # Constructor
 Initialize a new arguments parser with no options.
 ```Python
