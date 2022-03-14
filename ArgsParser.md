@@ -32,7 +32,7 @@ Parse the arguments of a command.
 ```Python
 parse(*args: str) -> Tuple[dict, list]
 ```
-`args`: The arguments to parse.
+`args`: The arguments to parse.  
 return: A pair of a dictionary and a list. The dictionary is all the
 options paired with their respective additional arguments. The list
 is all the remaining arguments that don't belong to any option. The
